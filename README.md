@@ -26,16 +26,3 @@ The main application logic is contained within `main.js` and `WindowManager.js`.
 ## Detailed Functionality
 - `WindowManager.js` handles the lifecycle of multiple browser windows, including creation, synchronization, and removal. It uses localStorage to maintain state across windows.
 - `main.js` initializes the 3D scene using Three.js, manages the window's resize events, and updates the scene based on window interactions.
-
-## Contributing
-Contributions to enhance or expand the project are welcome. Feel free to fork the repository, make changes, and submit pull requests.
-
-## License
-This project is open-sourced under the MIT License.
-
-## Acknowledgments
-- The Three.js team for their comprehensive 3D library.
-- x.com/didntdrinkwater for this readme.
-
-## Contact
-For more information and updates, follow [@_nonfigurativ_](https://twitter.com/_nonfigurativ_) on Twitter.
